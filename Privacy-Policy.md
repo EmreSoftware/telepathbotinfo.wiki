@@ -51,3 +51,4 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 
 ## 10. Inquiries
 For any questions or concerns about this Privacy Policy, please reach out to us via our Discord support channels.
+https://discord.gg/ymvYv2jVMH
