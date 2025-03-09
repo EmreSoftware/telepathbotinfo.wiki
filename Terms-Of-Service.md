@@ -31,3 +31,4 @@ These Terms shall be governed by and construed in accordance with the laws of Tu
 
 ## 10. Inquiries
 If you have any questions or concerns about these Terms, please contact us via our Discord support channels.
+https://discord.gg/ymvYv2jVMH
